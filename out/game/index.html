@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Lantern Tactics — The Sunken Watch</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23ffd83d'/%3E%3Ccircle cx='36' cy='44' r='11' fill='%231f9d4d'/%3E%3Ccircle cx='64' cy='44' r='11' fill='%231f9d4d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+  <header id="topbar">
+    <div id="title-block">
+      <h1>🏮 Lantern Tactics</h1>
+      <p id="map-name">The Sunken Watch</p>
+    </div>
+    <div id="turn-block">
+      <div id="phase-label">Your turn</div>
+      <div id="round-label">Round 1</div>
+    </div>
+    <button id="btn-sound" type="button" aria-label="Toggle sound">🔊</button>
+  </header>
+
+  <section id="board-wrap">
+    <div id="board" role="grid" aria-label="Battle grid"></div>
+    <div id="banner" hidden></div>
+  </section>
+
+  <section id="panel">
+    <div id="unit-card"></div>
+    <div id="preview" hidden></div>
+    <div id="actions">
+      <button id="btn-skill" type="button">✨ Skill</button>
+      <button id="btn-item" type="button">🧴 Oil flask ×2</button>
+      <button id="btn-wait" type="button">⏸ Wait</button>
+      <button id="btn-end" type="button">End turn ▶</button>
+    </div>
+    <p id="hint">Tap a unit, tap a blue tile to move, tap a red enemy to attack.</p>
+    <div id="log" aria-live="polite"></div>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
